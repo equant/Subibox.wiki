@@ -1,6 +1,10 @@
 This is not complete; just notes...
 
 # Install KivyPie, MPD
+```
+$ pip install --user python-mpd2
+$ pip install --user pillow
+```
 
 # Install SubiBox
 
